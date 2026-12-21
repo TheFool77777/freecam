@@ -95,6 +95,15 @@ Close the game and delete this file:
 Mods\freecam.dll
 ```
 
+## More mods
+
+Other gogh mods. They all install the same way — drop the DLLs into the same `Mods` folder and use them together:
+
+| Mod | What it does | Download |
+|---|---|---|
+| [GoghUnlimitedText](https://github.com/TheFool77777/GoghUnlimitedText) | Removes the length limit on chat, profile and mission text | [ZIP](https://github.com/TheFool77777/GoghUnlimitedText/releases/latest/download/GoghUnlimitedText.zip) |
+| [GoghPetChat](https://github.com/TheFool77777/GoghPetChat) | Shows your and your roommates' missions above the desktop companion; click yours to edit it | [ZIP](https://github.com/TheFool77777/GoghPetChat/releases/latest/download/GoghPetChat.zip) |
+
 ## Author
 
 **Yakou**

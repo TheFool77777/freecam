@@ -95,6 +95,15 @@ Mods\freecam.dll
 Mods\freecam.dll
 ```
 
+## 其他模組
+
+其他 gogh 模組，安裝方式都一樣，把 DLL 放進同一個 `Mods` 資料夾就能一起使用：
+
+| 模組 | 內容 | 下載 |
+|---|---|---|
+| [GoghUnlimitedText](https://github.com/TheFool77777/GoghUnlimitedText) | 解除聊天、個人資料、任務的字數限制，想打多少就打多少 | [ZIP](https://github.com/TheFool77777/GoghUnlimitedText/releases/latest/download/GoghUnlimitedText.zip) |
+| [GoghPetChat](https://github.com/TheFool77777/GoghPetChat) | 桌寵模式頭上顯示自己和室友的任務，點一下就能直接修改 | [ZIP](https://github.com/TheFool77777/GoghPetChat/releases/latest/download/GoghPetChat.zip) |
+
 ## 作者
 
 **Yakou**
