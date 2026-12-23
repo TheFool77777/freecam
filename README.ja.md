@@ -101,6 +101,8 @@ Mods\freecam.dll
 
 | Mod | 内容 | ダウンロード |
 |---|---|---|
+| [GoghShaders](https://github.com/TheFool77777/GoghShaders) | 空・海・ライティングをきれいにし、雪と花火の 2 つの天気を追加します | [ZIP](https://github.com/TheFool77777/GoghShaders/releases/latest/download/GoghShaders.zip) |
+| [GoghOptimizer](https://github.com/TheFool77777/GoghOptimizer) | ゲームを軽く、なめらかに。フレームレートアップ、読み込み高速化、公式の小さな不具合も修正します | [ZIP](https://github.com/TheFool77777/GoghOptimizer/releases/latest/download/GoghOptimizer.zip) |
 | [GoghUnlimitedText](https://github.com/TheFool77777/GoghUnlimitedText) | チャット・プロフィール・ミッションの文字数制限をなくします | [ZIP](https://github.com/TheFool77777/GoghUnlimitedText/releases/latest/download/GoghUnlimitedText.zip) |
 | [GoghPetChat](https://github.com/TheFool77777/GoghPetChat) | デスクトップマスコットで自分とルームメイトのミッションを頭の上に表示、クリックで編集できます | [ZIP](https://github.com/TheFool77777/GoghPetChat/releases/latest/download/GoghPetChat.zip) |
 

@@ -101,6 +101,8 @@ Mods\freecam.dll
 
 | 模组 | 内容 | 下载 |
 |---|---|---|
+| [GoghShaders](https://github.com/TheFool77777/GoghShaders) | 更漂亮的天空、海和灯光，还多了下雪和烟火两种天气 | [ZIP](https://github.com/TheFool77777/GoghShaders/releases/latest/download/GoghShaders.zip) |
+| [GoghOptimizer](https://github.com/TheFool77777/GoghOptimizer) | 让游戏更顺、更省资源，帧数更高、进房间更快，还修了几个官方小问题 | [ZIP](https://github.com/TheFool77777/GoghOptimizer/releases/latest/download/GoghOptimizer.zip) |
 | [GoghUnlimitedText](https://github.com/TheFool77777/GoghUnlimitedText) | 解除聊天、个人资料、任务的字数限制，想打多少就打多少 | [ZIP](https://github.com/TheFool77777/GoghUnlimitedText/releases/latest/download/GoghUnlimitedText.zip) |
 | [GoghPetChat](https://github.com/TheFool77777/GoghPetChat) | 桌宠模式头上显示自己和室友的任务，点一下就能直接修改 | [ZIP](https://github.com/TheFool77777/GoghPetChat/releases/latest/download/GoghPetChat.zip) |
 

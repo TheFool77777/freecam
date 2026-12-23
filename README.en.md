@@ -101,6 +101,8 @@ Other gogh mods. They all install the same way — drop the DLLs into the same `
 
 | Mod | What it does | Download |
 |---|---|---|
+| [GoghShaders](https://github.com/TheFool77777/GoghShaders) | A prettier sky, sea and lighting, plus two new weathers: snow and fireworks | [ZIP](https://github.com/TheFool77777/GoghShaders/releases/latest/download/GoghShaders.zip) |
+| [GoghOptimizer](https://github.com/TheFool77777/GoghOptimizer) | Makes the game smoother and lighter: higher FPS, faster room loading, and a few official bugs fixed | [ZIP](https://github.com/TheFool77777/GoghOptimizer/releases/latest/download/GoghOptimizer.zip) |
 | [GoghUnlimitedText](https://github.com/TheFool77777/GoghUnlimitedText) | Removes the length limit on chat, profile and mission text | [ZIP](https://github.com/TheFool77777/GoghUnlimitedText/releases/latest/download/GoghUnlimitedText.zip) |
 | [GoghPetChat](https://github.com/TheFool77777/GoghPetChat) | Shows your and your roommates' missions above the desktop companion; click yours to edit it | [ZIP](https://github.com/TheFool77777/GoghPetChat/releases/latest/download/GoghPetChat.zip) |
 
